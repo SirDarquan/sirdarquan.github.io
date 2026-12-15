@@ -99490,7 +99490,9 @@ if(o!=null)k.m(0,"Authorization","Bearer "+A.l(o))
 o=A.m(l,l)
 n=c.f
 if(n!=null)o.K(0,n)
-m=A.bX(a,0,null)
+n=c.d
+if(n!=null){n.toString
+o.m(0,"redirect_to",n)}m=A.bX(a,0,null)
 l=A.cp(m.geA(),l,t.z)
 l.K(0,o)
 s=3
@@ -99654,19 +99656,19 @@ s=1
 break
 case 1:return A.r(q,r)}})
 return A.t($async$Be,r)},
-vK(a,b){return this.a95(a,!0)},
-a95(a,b){var s=0,r=A.u(t.H),q,p=this,o,n,m,l,k,j
-var $async$vK=A.v(function(c,d){if(c===1)return A.q(d,r)
+vK(a,b,c){return this.a95(a,b,!0)},
+a95(a,b,c){var s=0,r=A.u(t.H),q,p=this,o,n,m,l,k,j
+var $async$vK=A.v(function(d,e){if(d===1)return A.q(e,r)
 for(;;)switch(s){case 0:s=3
 return A.o(p.Be(),$async$vK)
-case 3:o=d
+case 3:o=e
 n=p.gtg()
 m=t.N
 l=t.z
 k=A.a9(["captcha_token",null],m,t.T)
 j=o!=null?"s256":null
 s=4
-return A.o(n.ns(p.f+"/otp",B.hf,A.DD(A.a9(["email",a,"data",A.m(m,l),"create_user",!0,"gotrue_meta_security",k,"code_challenge",o,"code_challenge_method",j],m,l),p.r,null,null,null,null)),$async$vK)
+return A.o(n.ns(p.f+"/otp",B.hf,A.DD(A.a9(["email",a,"data",A.m(m,l),"create_user",!0,"gotrue_meta_security",k,"code_challenge",o,"code_challenge_method",j],m,l),p.r,null,null,null,b)),$async$vK)
 case 4:s=1
 break
 case 1:return A.r(q,r)}})
@@ -101685,7 +101687,7 @@ A3(a){return this.a8s(a)},
 a8s(a){var s=0,r=A.u(t.H),q=this
 var $async$A3=A.v(function(b,c){if(b===1)return A.q(c,r)
 for(;;)switch(s){case 0:s=2
-return A.o(q.a.ghC().vK(B.d.cV(a),!0),$async$A3)
+return A.o(q.a.ghC().vK(B.d.cV(a),"https://sirdarquan.github.io/panama-spanish/",!0),$async$A3)
 case 2:return A.r(null,r)}})
 return A.t($async$A3,r)},
 Qs(a,b){return this.aHz(a,b)},
