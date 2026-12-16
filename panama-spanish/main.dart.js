@@ -30434,7 +30434,7 @@ case 13:if(!J.d(n,$.BS)){s=1
 break}s=i<J.bD(j)-1?14:15
 break
 case 14:s=16
-return A.o(A.nr(B.JG,h),$async$C6)
+return A.o(A.nr(B.JI,h),$async$C6)
 case 16:case 15:case 11:++i
 s=10
 break
@@ -60232,7 +60232,7 @@ return h}}
 A.F1.prototype={
 xV(a){var s=this.ch
 s===$&&A.a()
-s.e=B.JH
+s.e=B.JG
 s.bO(0)
 s=this.cx
 s===$&&A.a()
@@ -64262,7 +64262,7 @@ af(){return new A.JJ(null,null)}}
 A.JJ.prototype={
 au(){var s,r=this
 r.aK()
-s=A.bS(null,B.JI,null,null,r)
+s=A.bS(null,B.JH,null,null,r)
 r.d!==$&&A.aK()
 r.d=s
 r.xo()},
@@ -101548,7 +101548,7 @@ A.a4J.prototype={}
 A.xK.prototype={
 I(a){var s=null,r=this.c
 r=r==null?s:"GoException: "+r.a
-return A.qw(!0,A.cv(A.bW(A.b([B.a33,B.c0,A.ak(r==null?"page not found":r,s,s,s,s,s,s,s),B.c0,new A.JD(new A.afu(a),B.a2M,s)],t.p),B.B,B.di,B.x),s,s),!0,!1,B.U,!0,!0)}}
+return A.qw(!0,A.cv(A.bW(A.b([B.a34,B.c0,A.ak(r==null?"page not found":r,s,s,s,s,s,s,s),B.c0,new A.JD(new A.afu(a),B.a2N,s)],t.p),B.B,B.di,B.x),s,s),!0,!1,B.U,!0,!0)}}
 A.afu.prototype={
 $0(){return A.nv(this.a).mt(0,"/",null)},
 $S:0}
@@ -101595,10 +101595,10 @@ return A.bq(s,s,s,this.$ti.i("hN<1>").a(this.c).x,!1,s,s,!1,s,!0,s,s,s,s,s,s,s,s
 ot(a,b,c,d){return this.$ti.i("hN<1>").a(this.c).CW.$4(a,b,c,d)}}
 A.ux.prototype={}
 A.yp.prototype={
-I(a){var s=null,r=A.rT(s,s,B.a3t),q=this.c
+I(a){var s=null,r=A.rT(s,s,B.a3u),q=this.c
 q=q==null?s:"GoException: "+q.a
 if(q==null)q="page not found"
-return A.me(r,A.cv(A.bW(A.b([new A.HC(q,s),A.XT(B.a30,s,s,new A.amI(a),s,s)],t.p),B.B,B.di,B.x),s,s),s,s)}}
+return A.me(r,A.cv(A.bW(A.b([new A.HC(q,s),A.XT(B.a31,s,s,new A.amI(a),s,s)],t.p),B.B,B.di,B.x),s,s),s,s)}}
 A.amI.prototype={
 $0(){return A.nv(this.a).mt(0,"/",null)},
 $S:0}
@@ -104807,7 +104807,7 @@ if(J.bD(i)===0){s=1
 break}p=4
 s=7
 return A.o(n.wu(),$async$ir)
-case 7:m=c?0.55:0.98
+case 7:m=c?0.3:0.98
 l=n.c
 l=l==null?null:J.az(l,"name")
 k=n.c
@@ -104881,7 +104881,7 @@ o=p&&r?A.aaJ(A.fi(B.cx[q].a,i,i,i),e):A.fi(B.cx[q].a,i,i,i)
 p=p&&r?A.aaJ(A.fi(B.cx[q].c,i,i,i),e):A.fi(B.cx[q].c,i,i,i)
 s.push(new A.U8(o,p,B.cx[q].b,i))}return A.me(i,f,new A.U7(f.f,s,j.gYt(),i),i)}f=j.e
 s=t.p
-r=A.b([A.aQW(A.L(a).ax.b,B.a3l,i,18)],s)
+r=A.b([A.aQW(A.L(a).ax.b,B.a3m,i,18)],s)
 if(g){p=A.L(a).ok.w
 B.c.L(r,A.b([B.nJ,A.bW(A.b([A.ak("Qu\xe9 Xopa",i,i,i,i,p==null?i:p.e4(B.aa),i,i),A.ak("Panama Spanish",i,i,i,i,A.L(a).ok.ax,i,i)],s),B.a9,B.n,B.x)],s))}r=A.d7(r,B.B,B.n,B.aw,0)
 p=A.hn(new A.ee(B.oz,i,i,new A.aV(B.JX,A.lW(i,i,B.rf,i,i,new A.a9R(a),i,i,"Account & Settings"),i),i),1)
@@ -104988,7 +104988,7 @@ break
 case 6:case 1:return A.t(q,r)
 case 2:return A.r(o.at(-1),r)}})
 return A.u($async$tK,r)},
-I(a){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=A.L(a),g=j.gdX().bQ($.aVb(),t.gu),f=j.Q||j.as,e=A.j4(B.V,B.a35,B.A,i,i,new A.e6(B.ak,i,i,A.ef(14),i,i,B.aV),i,48,i,i,i,i,48),d=h.ok,c=d.f
+I(a){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=A.L(a),g=j.gdX().bQ($.aVb(),t.gu),f=j.Q||j.as,e=A.j4(B.V,B.a36,B.A,i,i,new A.e6(B.ak,i,i,A.ef(14),i,i,B.aV),i,48,i,i,i,i,48),d=h.ok,c=d.f
 c=A.ak("\xa1Qu\xe9 Xopa!",i,i,i,i,c==null?i:c.e4(B.aa),i,i)
 s=d.Q
 r=s==null
@@ -104998,7 +104998,7 @@ p=q.rx
 q=s.b1(p==null?q.k3:p)}p=t.p
 q=A.d7(A.b([e,B.jP,A.hn(A.bW(A.b([c,A.ak("Panamanian Spanish for Everyday Life",i,i,i,i,q,i,i)],p),B.a9,B.n,B.x),1)],p),B.B,B.n,B.x,0)
 e=f?i:new A.aAG(j)
-e=A.S0(j.Q?B.Y5:B.Mt,B.a3h,e,i)
+e=A.S0(j.Q?B.Y5:B.Mt,B.a3i,e,i)
 if(r)c=i
 else{c=h.ax
 o=c.rx
@@ -105106,7 +105106,7 @@ return null},
 $S:0}
 A.xW.prototype={
 lL(a,b){var s=null
-return new A.DR(3,A.me(A.rT(s,B.YN,B.a2W),B.YM,s,s),s)}}
+return new A.DR(3,A.me(A.rT(s,B.YN,B.a2X),B.YM,s,s),s)}}
 A.ML.prototype={
 af(){return new A.a5d(A.b([0,0,0],t.t))}}
 A.a5d.prototype={
@@ -105189,7 +105189,7 @@ o=t.p
 m=A.b([],o)
 for(h=0;h<a0.gA(a1);++h)m.push(A.abO(A.ak(a0.h(a1,h).c,a,a,a,a,a,a,a),new A.aKF(s,h,a1),h===r))
 m.push(B.f7)
-m.push(A.aX5(B.Mm,B.a2K,new A.aKG(s),s.y))
+m.push(A.aX5(B.Mm,B.a2L,new A.aKG(s),s.y))
 a0=A.b([A.ox(B.bp,m,B.DY,8,8),B.c0],o)
 if(p){p=i?B.cL.h1(0.14):B.eu.h1(0.16)
 m=i?B.iS:B.LH
@@ -105212,9 +105212,9 @@ else{p=p.ax
 e=p.rx
 p=m.b1(e==null?p.k3:e)}p=A.ak(k,a,a,a,a,p,a,a)
 m=b.c
-e=A.aRt(B.dN,B.a2Y,new A.aKI(m,l))
-m=A.aoi(B.mi,B.a3_,new A.aKJ(m,l),a)
-a0.push(A.eI(new A.aV(B.qu,A.bW(A.b([g,B.c_,f,B.cD,p,B.bR,A.ox(B.bp,A.b([e,m,A.S0(B.Mv,B.a3o,s.Q?a:new A.aKK(s,q),a)],o),B.c2,8,10)],o),B.a9,B.n,B.x),a),a,a,a,a))
+e=A.aRt(B.dN,B.a2Z,new A.aKI(m,l))
+m=A.aoi(B.mi,B.a30,new A.aKJ(m,l),a)
+a0.push(A.eI(new A.aV(B.qu,A.bW(A.b([g,B.c_,f,B.cD,p,B.bR,A.ox(B.bp,A.b([e,m,A.S0(B.Mv,B.a3p,s.Q?a:new A.aKK(s,q),a)],o),B.c2,8,10)],o),B.a9,B.n,B.x),a),a,a,a,a))
 a0.push(B.c0)
 for(d=0;d<n.length;d=c){c=d+1
 B.c.L(a0,A.b([new A.a5A(c,n[d],s.x[d],new A.aKL(s,d),a),B.b2],o))}return A.pX(A.b([A.cv(new A.cC(B.hS,A.bW(a0,B.ca,B.n,B.x),a),a,a)],o),B.bt,a,!1)},
@@ -105423,7 +105423,7 @@ l=A.ak("\xa1Qu\xe9 xopa"+(!n&&a7.b.length!==0?", "+a7.b:"")+"!",a0,a0,a0,a0,a0,a
 h=t.p
 l=A.rT(A.b([A.lW(a0,a0,B.Mq,a0,a0,new A.aiI(b0),a0,a0,"Refresh progress"),A.lW(a0,a0,B.rf,a0,a0,new A.aiJ(a9),a0,a0,"Account & Settings")],h),a0,l)
 g=A.ef(22)
-f=A.j4(a0,B.a2Q,B.A,a0,a0,new A.e6(B.l.h1(0.18),a0,a0,A.ef(20),a0,a0,B.aV),a0,a0,a0,B.K2,a0,a0,a0)
+f=A.j4(a0,B.a2R,B.A,a0,a0,new A.e6(B.l.h1(0.18),a0,a0,A.ef(20),a0,a0,B.aV),a0,a0,a0,B.K2,a0,a0,a0)
 e=a1.a
 e=e==null?a0:e.d
 if(e==null)e="Start Your Panama Journey"
@@ -105623,7 +105623,7 @@ if(q!==r){s.w=q
 r=q}s.ty(r)}if(s.as){p=B.e.aQ(s.z/a4.gA(a5)*100)
 r=a2.b.ok
 o=r.f
-return A.cv(new A.cC(B.Fa,A.eI(new A.aV(B.iv,A.bW(A.b([B.M2,B.bR,A.ak("\xa1Qu\xe9 pritty! Lesson Complete",a3,a3,a3,a3,o==null?a3:o.e4(B.aa),B.bA,a3),B.bk,A.ak("You scored "+p+"% ("+s.z+"/"+a4.gA(a5)+"). All "+a4.gA(a5)+" phrases have been added to your Spaced-Repetition Review deck!",a3,a3,a3,a3,r.z,B.bA,a3),B.CX,A.pw(B.a3s,new A.aFH(a2.c),a3)],t.p),B.B,B.n,B.aw),a3),a3,a3,B.eB,a3),a3),a3,a3)}if(s.x){n=a4.h(a5,s.y)
+return A.cv(new A.cC(B.Fa,A.eI(new A.aV(B.iv,A.bW(A.b([B.M2,B.bR,A.ak("\xa1Qu\xe9 pritty! Lesson Complete",a3,a3,a3,a3,o==null?a3:o.e4(B.aa),B.bA,a3),B.bk,A.ak("You scored "+p+"% ("+s.z+"/"+a4.gA(a5)+"). All "+a4.gA(a5)+" phrases have been added to your Spaced-Repetition Review deck!",a3,a3,a3,a3,r.z,B.bA,a3),B.CX,A.pw(B.a3t,new A.aFH(a2.c),a3)],t.p),B.B,B.n,B.aw),a3),a3,a3,B.eB,a3),a3),a3,a3)}if(s.x){n=a4.h(a5,s.y)
 m=s.agC(a5,s.y)
 r=s.y
 o=a4.gA(a5)
@@ -105658,7 +105658,7 @@ j=k.as
 i=t.p
 o=A.d7(A.b([A.hn(A.aY3(A.ef(8),(r+1)/o),1),B.f6,A.ak(""+(s.w+1)+" / "+a4.gA(a5),a3,a3,a3,a3,j,a3,a3)],i),B.B,B.n,B.x,0)
 r=a2.d
-g=A.d7(A.b([A.Dh(A.ak(A.cX(f.y,"_"," "),a3,a3,a3,a3,a3,a3,a3),B.ec),B.nM,A.aj4(B.dN,new A.aFL(r,f),"Play normal speed"),B.Y3,A.aXu(B.mi,new A.aFM(r,f),"Play slow (0.65x)")],i),B.B,B.n,B.x,0)
+g=A.d7(A.b([A.Dh(A.ak(A.cX(f.y,"_"," "),a3,a3,a3,a3,a3,a3,a3),B.ec),B.nM,A.aj4(B.dN,new A.aFL(r,f),"Play normal speed"),B.Y3,A.aXu(B.mi,new A.aFM(r,f),"Play slow (0.3x)")],i),B.B,B.n,B.x,0)
 d=k.e
 d=d==null?a3:d.jc(l.ax.b,B.aa)
 d=A.ak(f.d,a3,a3,a3,a3,d,a3,a3)
@@ -105680,12 +105680,12 @@ g=e.a
 k=k.x
 B.c.L(r,A.b([B.b2,A.j4(a3,A.bW(A.b([A.d7(A.b([A.ak(g,a3,a3,a3,a3,k==null?a3:k.e4(B.aa),a3,a3),B.f7,A.Dh(A.ak(e.c,a3,a3,a3,a3,B.hD,a3,a3),B.ec)],i),B.B,B.n,B.x,0),B.hx,A.ak("Meaning: "+e.b,a3,a3,a3,a3,a3,a3,a3)],i),B.a9,B.n,B.x),B.A,a3,a3,new A.e6(l,a3,a3,j,a3,a3,B.aV),a3,a3,a3,B.K6,a3,a3,1/0)],i))}r=A.b([o,B.f8,A.eI(new A.aV(B.eB,A.bW(r,B.a9,B.n,B.x),a3),a3,a3,a3,a3),B.bR],i)
 o=f.w
-if(o.length!==0)r.push(A.eI(A.pW(!1,a3,a3,a3,!0,a3,a3,a3,!0,a3,B.M7,a3,a3,a3,a3,a3,!1,a3,a3,a3,a3,a3,A.ak(o,a3,a3,a3,a3,a3,a3,a3),a3,B.a2O,a3,a3),a3,a3,a3,a3))
+if(o.length!==0)r.push(A.eI(A.pW(!1,a3,a3,a3,!0,a3,a3,a3,!0,a3,B.M7,a3,a3,a3,a3,a3,!1,a3,a3,a3,a3,a3,A.ak(o,a3,a3,a3,a3,a3,a3,a3),a3,B.a2P,a3,a3),a3,a3,a3,a3))
 o=f.x
-if(o.length!==0)B.c.L(r,A.b([B.c_,A.eI(A.pW(!1,a3,a3,a3,!0,a3,a3,a3,!0,a3,B.Ml,a3,a3,a3,a3,a3,!1,a3,a3,a3,a3,a3,A.ak(o,a3,a3,a3,a3,a3,a3,a3),a3,B.a32,a3,a3),a3,a3,a3,a3)],i))
+if(o.length!==0)B.c.L(r,A.b([B.c_,A.eI(A.pW(!1,a3,a3,a3,!0,a3,a3,a3,!0,a3,B.Ml,a3,a3,a3,a3,a3,!1,a3,a3,a3,a3,a3,A.ak(o,a3,a3,a3,a3,a3,a3,a3),a3,B.a33,a3,a3),a3,a3,a3,a3)],i))
 r.push(B.jQ)
 o=A.b([],i)
-if(s.w>0)o.push(A.aoi(B.Mk,B.a3p,new A.aFO(s),a3))
+if(s.w>0)o.push(A.aoi(B.Mk,B.a3q,new A.aFO(s),a3))
 o.push(B.nM)
 l=A.fi(s.w<a4.gA(a5)-1?B.Lw:B.LQ,a3,a3,a3)
 o.push(A.S0(l,A.ak(s.w<a4.gA(a5)-1?"Next Phrase":"Take Quick Check",a3,a3,a3,a3,a3,a3,a3),new A.aFP(s,a5),a3))
@@ -105793,7 +105793,7 @@ default:return B.LF}},
 lL(a,b){var s,r=null,q=b.bQ($.aQp(),t.Wu),p=A.hl(b.bQ($.Ce(),t.Dg))
 if(p==null)p=B.j9
 s=A.L(a)
-return A.me(A.rT(r,r,B.a3a),A.rV(q,new A.ak4(this,s,p),new A.ak5(),new A.ak6(),t.x6,t.jK),r,r)}}
+return A.me(A.rT(r,r,B.a3b),A.rV(q,new A.ak4(this,s,p),new A.ak5(),new A.ak6(),t.x6,t.jK),r,r)}}
 A.ak6.prototype={
 $0(){return B.dE},
 $S:63}
@@ -105892,19 +105892,19 @@ if(n.e==null)A.X(A.a4(u.w))
 n.gdT().ev(m)}return A.t(null,r)}})
 return A.u($async$CE,r)},
 I(a){var s,r,q,p,o=this,n=null,m=o.gdX(),l=m.bQ($.Cf(),t.Jn),k=m.bQ($.mN(),t.Hq),j=A.L(a)
-m=A.rT(n,n,B.a38)
+m=A.rT(n,n,B.a39)
 s=B.ak.h1(0.08)
 r=j.ok
 q=r.x
 p=t.p
-return A.me(m,A.pX(A.b([A.cv(new A.cC(B.hS,A.bW(A.b([A.eI(new A.aV(B.qs,A.d7(A.b([B.HA,B.jP,A.hn(A.bW(A.b([A.ak("AnythingTranslate \xb7 Panama Spanish",n,n,n,n,q==null?n:q.e4(B.aa),n,n),B.Y8,A.ak("Translate any English phrase into Panamanian Spanish, copy the result, and paste it straight into your flashcards.",n,n,n,n,r.Q,n,n)],p),B.a9,B.n,B.x),1),B.nJ,A.aRt(B.M1,B.a2Z,new A.aHm(o))],p),B.B,B.n,B.x,0),n),n,s,n,n),B.c0,A.qL(B.bv,n,B.MG,n,n,!1,new A.aHn(o),n),B.c0,A.rV(l,new A.aHo(o,j,k),new A.aHp(),new A.aHq(),t.Xg,t.l7)],p),B.ca,B.n,B.x),n),n,n)],p),B.Kf,n,!1),n,new A.xP(B.re,new A.aHr(o),B.a3j,n))}}
+return A.me(m,A.pX(A.b([A.cv(new A.cC(B.hS,A.bW(A.b([A.eI(new A.aV(B.qs,A.d7(A.b([B.HA,B.jP,A.hn(A.bW(A.b([A.ak("AnythingTranslate \xb7 Panama Spanish",n,n,n,n,q==null?n:q.e4(B.aa),n,n),B.Y8,A.ak("Translate any English phrase into Panamanian Spanish, copy the result, and paste it straight into your flashcards.",n,n,n,n,r.Q,n,n)],p),B.a9,B.n,B.x),1),B.nJ,A.aRt(B.M1,B.a3_,new A.aHm(o))],p),B.B,B.n,B.x,0),n),n,s,n,n),B.c0,A.qL(B.bv,n,B.MG,n,n,!1,new A.aHn(o),n),B.c0,A.rV(l,new A.aHo(o,j,k),new A.aHp(),new A.aHq(),t.Xg,t.l7)],p),B.ca,B.n,B.x),n),n,n)],p),B.Kf,n,!1),n,new A.xP(B.re,new A.aHr(o),B.a3k,n))}}
 A.aHh.prototype={
 $1(a){var s=this
 return new A.vw(new A.aHg(s.a,s.b,s.c,s.d,s.e,s.f),null)},
 $S:672}
 A.aHg.prototype={
 $2(a,b){var s=this,r=null,q=s.c,p=s.a,o=s.d,n=s.e,m=s.f,l=t.p
-return new A.wK(B.a34,A.aZF(A.dt(A.bW(A.b([A.qL(B.bv,q,A.aRL(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,"e.g., \xbfCu\xe1nto cuesta esto?",r,r,r,r,r,r,r,r,"Panamanian Spanish *",!0,!0,!1,r,r,r,r,r,r,r,r,A.lW(r,r,B.M5,r,r,new A.aHc(p,q,b),r,r,"Paste from clipboard"),r,r,r,r,r),r,r,!1,r,r),B.b2,A.qL(B.bv,o,B.MC,r,r,!1,r,r),B.b2,A.qL(B.bv,n,B.MI,r,r,!1,r,r),B.b2,A.qL(B.bv,m,B.MB,r,r,!1,r,r),B.b2,A.aWR(B.ME,p.a,!1,B.OE,new A.aHd(p,b),t.N)],l),B.B,B.n,B.aw),r,440),r,B.am,r,r,B.ap),A.b([A.XT(B.a2L,r,r,new A.aHe(a),r,r),A.pw(B.a2y,new A.aHf(p,s.b,q,o,n,m,a),r)],l),r)},
+return new A.wK(B.a35,A.aZF(A.dt(A.bW(A.b([A.qL(B.bv,q,A.aRL(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,"e.g., \xbfCu\xe1nto cuesta esto?",r,r,r,r,r,r,r,r,"Panamanian Spanish *",!0,!0,!1,r,r,r,r,r,r,r,r,A.lW(r,r,B.M5,r,r,new A.aHc(p,q,b),r,r,"Paste from clipboard"),r,r,r,r,r),r,r,!1,r,r),B.b2,A.qL(B.bv,o,B.MC,r,r,!1,r,r),B.b2,A.qL(B.bv,n,B.MI,r,r,!1,r,r),B.b2,A.qL(B.bv,m,B.MB,r,r,!1,r,r),B.b2,A.aWR(B.ME,p.a,!1,B.OE,new A.aHd(p,b),t.N)],l),B.B,B.n,B.aw),r,440),r,B.am,r,r,B.ap),A.b([A.XT(B.a2M,r,r,new A.aHe(a),r,r),A.pw(B.a2y,new A.aHf(p,s.b,q,o,n,m,a),r)],l),r)},
 $S:673}
 A.aHc.prototype={
 $0(){var s=0,r=A.v(t.H),q=this,p
@@ -105972,7 +105972,7 @@ A.aHo.prototype={
 $1(a){var s,r,q,p,o=null,n=this.a,m=J.c3(a),l=m.hU(a,new A.aHi(n)),k=A.U(l,l.$ti.i("n.E"))
 if(k.length===0){n=m.ga8(a)?"No personal phrases yet":'No matches for "'+n.w+'"'
 m=this.b.ok.w
-return A.eI(new A.aV(B.iv,A.bW(A.b([B.Mb,B.c_,A.ak(n,o,o,o,o,m==null?o:m.e4(B.aR),o,o),B.cD,B.a2N],t.p),B.B,B.n,B.x),o),o,o,o,o)}m=t.p
+return A.eI(new A.aV(B.iv,A.bW(A.b([B.Mb,B.c_,A.ak(n,o,o,o,o,m==null?o:m.e4(B.aR),o,o),B.cD,B.a2O],t.p),B.B,B.n,B.x),o),o,o,o,o)}m=t.p
 l=A.b([],m)
 for(s=k.length,r=this.c,q=0;q<k.length;k.length===s||(0,A.K)(k),++q){p=k[q]
 B.c.L(l,A.b([new A.a2M(p,new A.aHj(r,p),new A.aHk(n,p),o),B.c_],m))}return A.bW(l,B.B,B.n,B.x)},
@@ -106059,7 +106059,7 @@ case 6:case 1:return A.t(q,r)
 case 2:return A.r(o.at(-1),r)}})
 return A.u($async$o9,r)},
 I(a){var s=this,r=null,q=s.gdX(),p=q.bQ($.mM(),t.hF),o=q.bQ($.mN(),t.Hq),n=A.L(a)
-return A.me(A.rT(A.b([A.aX5(r,B.a2J,new A.aJK(s),s.y),B.f6],t.p),r,B.a2R),A.rV(p,new A.aJL(s,n,a,o),new A.aJM(),new A.aJN(),t.lW,t.jK),r,r)}}
+return A.me(A.rT(A.b([A.aX5(r,B.a2K,new A.aJK(s),s.y),B.f6],t.p),r,B.a2S),A.rV(p,new A.aJL(s,n,a,o),new A.aJM(),new A.aJN(),t.lW,t.jK),r,r)}}
 A.aJu.prototype={
 $0(){return this.a.x=!0},
 $S:0}
@@ -106086,7 +106086,7 @@ $S:54}
 A.aJL.prototype={
 $1(a){var s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e=J.c3(a),d=e.hU(a,new A.aJA()),c=A.U(d,d.$ti.i("n.E"))
 if(e.ga8(a)){e=g.b.ok.r
-return A.cv(new A.cC(B.kJ,new A.aV(B.eB,A.bW(A.b([B.Me,B.b2,A.ak("Your flashcard deck is empty",f,f,f,f,e==null?f:e.e4(B.aa),f,f),B.bk,B.a37,B.f8,A.pw(B.a2w,new A.aJB(g.c),f)],t.p),B.B,B.n,B.aw),f),f),f,f)}if(c.length===0){d=g.b.ok.f
+return A.cv(new A.cC(B.kJ,new A.aV(B.eB,A.bW(A.b([B.Me,B.b2,A.ak("Your flashcard deck is empty",f,f,f,f,e==null?f:e.e4(B.aa),f,f),B.bk,B.a38,B.f8,A.pw(B.a2w,new A.aJB(g.c),f)],t.p),B.B,B.n,B.aw),f),f),f,f)}if(c.length===0){d=g.b.ok.f
 return A.cv(new A.cC(B.kJ,new A.aV(B.eB,A.bW(A.b([B.Mg,B.b2,A.ak("All caught up!",f,f,f,f,d==null?f:d.e4(B.aa),f,f),B.bk,A.ak("You have "+e.gA(a)+" phrases growing in your long-term memory. Come back tomorrow or learn a new lesson!",f,f,f,f,f,B.bA,f),B.f8,A.pw(B.a2F,new A.aJC(g.c),f)],t.p),B.B,B.n,B.aw),f),f),f,f)}s=B.c.gN(c)
 e=g.a
 d=c.length
@@ -106126,7 +106126,7 @@ if(p==null)q=f
 else{q=q.ax
 m=q.rx
 q=p.b1(m==null?q.k3:m)}B.c.L(n,A.b([B.CY,A.ak("Tap card or press Space to reveal meaning",f,f,f,f,q,f,f)],r))}d=A.b([d,B.bR,A.eI(A.pK(!1,o,!0,new A.aV(B.iv,A.bW(n,B.B,B.n,B.x),f),f,!0,f,f,f,f,f,f,f,f,f,new A.aJF(e),f,f,f,f,f,f,f),f,f,f,f),B.f8],r)
-if(!e.w)d.push(A.pw(B.a2U,new A.aJG(e),f))
+if(!e.w)d.push(A.pw(B.a2V,new A.aJG(e),f))
 else{q=A.b([],r)
 for(p=s.w,o=s.x,n=s.y,i=0;i<4;++i){h=B.Q9[i]
 m=A.afP(h.c,f,f,f,f,f)
@@ -106268,7 +106268,7 @@ if(!f.y&&a!=null){f.y=!0
 f.w.sdf(0,a.b)}s=A.hl(a4)
 if(s==null)s="v0.1.0-alpha.1+1"
 r=B.d.n(s,"-")?"Prerelease":"Stable"
-q=A.rT(e,e,B.a2H)
+q=A.rT(e,e,B.a2I)
 p=a5.ok
 o=p.w
 n=o==null
@@ -106285,9 +106285,9 @@ l=A.ak("Register this device so you can sign in with 1 tap and never type a pass
 i=A.hn(A.qL(B.bv,f.x,B.MF,e,e,!1,e,e),1)
 h=f.Q
 g=h?e:new A.aL_(f)
-m=A.eI(new A.aV(B.bt,A.bW(A.b([m,B.cD,l,B.bR,A.d7(A.b([i,B.f6,A.S0(h?B.Y7:B.re,B.a2V,g,e)],j),B.B,B.n,B.x,0),B.b2,A.rV(a0,new A.aL0(f,a5),new A.aL1(a5),new A.aL2(),t.m4,t.l7)],j),B.a9,B.n,B.x),e),e,e,e,e)
+m=A.eI(new A.aV(B.bt,A.bW(A.b([m,B.cD,l,B.bR,A.d7(A.b([i,B.f6,A.S0(h?B.Y7:B.re,B.a2W,g,e)],j),B.B,B.n,B.x,0),B.b2,A.rV(a0,new A.aL0(f,a5),new A.aL1(a5),new A.aL2(),t.m4,t.l7)],j),B.a9,B.n,B.x),e),e,e,e,e)
 o=A.ak("Learning & Appearance",e,e,e,e,n?e:o.e4(B.aa),e,e)
-o=A.b([o,B.b2,new A.XI(a3,new A.aL3(f),B.a2z,B.a3u,B.U,e),B.ir,B.cD,A.d7(A.b([B.a3f,B.nM,new A.IC(!0,new A.aL4(f,a3),e,e,e,e,B.A,e,!1,e,!0,e,new A.a6h(B.a3c,B.M3,e,e,e),e)],j),B.B,B.n,B.x,0)],j)
+o=A.b([o,B.b2,new A.XI(a3,new A.aL3(f),B.a2z,B.a2H,B.U,e),B.ir,B.cD,A.d7(A.b([B.a3g,B.nM,new A.IC(!0,new A.aL4(f,a3),e,e,e,e,B.A,e,!1,e,!0,e,new A.a6h(B.a3d,B.M3,e,e,e),e)],j),B.B,B.n,B.x,0)],j)
 if(!f.at)o.push(B.rr)
 else if(J.eq(f.as)){if(p==null)c=e
 else{c=a5.ax
@@ -106302,7 +106302,7 @@ p.push(new A.j8(h.h(i,d),A.ak(A.k(h.h(i,d))+" ("+A.k(h.h(i,"locale"))+")",e,B.aY
 o.push(B.a2B)
 o.push(B.bk)
 o.push(A.aSn(new A.aL6(f),B.PW,A.cu([a2],a1),a1))
-return A.me(q,A.pX(A.b([A.cv(new A.cC(B.kK,A.bW(A.b([k,B.bR,m,B.bR,A.eI(new A.aV(B.bt,A.bW(o,B.a9,B.n,B.x),e),e,e,e,e),B.bR,A.eI(A.pW(!1,e,e,e,!0,e,e,e,!0,e,B.Mu,e,e,e,e,e,!1,e,e,e,e,e,A.ak(s+" \xb7 Channel: "+r,e,e,e,e,e,e,e),e,B.a2I,e,e),e,e,e,e),B.jQ,A.aoi(B.Mr,B.a2C,new A.aL7(f),e)],j),B.ca,B.n,B.x),e),e,e)],j),B.bt,e,!1),e,e)}}
+return A.me(q,A.pX(A.b([A.cv(new A.cC(B.kK,A.bW(A.b([k,B.bR,m,B.bR,A.eI(new A.aV(B.bt,A.bW(o,B.a9,B.n,B.x),e),e,e,e,e),B.bR,A.eI(A.pW(!1,e,e,e,!0,e,e,e,!0,e,B.Mu,e,e,e,e,e,!1,e,e,e,e,e,A.ak(s+" \xb7 Channel: "+r,e,e,e,e,e,e,e),e,B.a2J,e,e),e,e,e,e),B.jQ,A.aoi(B.Mr,B.a2C,new A.aL7(f),e)],j),B.ca,B.n,B.x),e),e,e)],j),B.bt,e,!1),e,e)}}
 A.aKQ.prototype={
 $0(){var s=this.a
 s.as=this.b
@@ -114698,10 +114698,10 @@ B.Hg=new A.a7A()
 B.a6Y=new A.abb(0,"pixel")
 B.Hk=new A.ph(null,null,null,null,null,null,null)
 B.Hl=new A.Dc(null,null,null,null,null,null)
-B.a3k=new A.bf("No sentence patterns available.",null,null,null,null,null,null,null,null,null)
-B.Hm=new A.eY(B.V,null,null,B.a3k,null)
-B.a31=new A.bf("No items in this lesson yet.",null,null,null,null,null,null,null,null,null)
-B.Hn=new A.eY(B.V,null,null,B.a31,null)
+B.a3l=new A.bf("No sentence patterns available.",null,null,null,null,null,null,null,null,null)
+B.Hm=new A.eY(B.V,null,null,B.a3l,null)
+B.a32=new A.bf("No items in this lesson yet.",null,null,null,null,null,null,null,null,null)
+B.Hn=new A.eY(B.V,null,null,B.a32,null)
 B.a7f=new A.azV(0,"material")
 B.HC=new A.kF(null,null,null,null,null,null,null,null,null,null)
 B.dE=new A.eY(B.V,null,null,B.HC,null)
@@ -114725,10 +114725,10 @@ B.Hw=new A.x2(1,"warning")
 B.Hx=new A.x2(2,"error")
 B.Hy=new A.x4(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.hD=new A.A(!0,null,null,null,null,null,11,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.a2S=new A.bf("Exception",null,B.hD,null,null,null,null,null,null,null)
+B.a2T=new A.bf("Exception",null,B.hD,null,null,null,null,null,null,null)
 B.A=new A.x9(0,"none")
 B.ec=new A.ow(-2,-2)
-B.Hz=new A.Dg(B.a2S,B.ec,null)
+B.Hz=new A.Dg(B.a2T,B.ec,null)
 B.rb=new A.bg(983632,"MaterialIcons",null,!1)
 B.M4=new A.cd(B.rb,null,null,null,null)
 B.l=new A.O(1,1,1,1,B.i)
@@ -115015,11 +115015,11 @@ B.JE=new A.b9(195e3)
 B.JF=new A.b9(2e4)
 B.F=new A.b9(2e5)
 B.lu=new A.b9(2e6)
-B.JG=new A.b9(22e4)
-B.JH=new A.b9(225e3)
+B.JG=new A.b9(225e3)
 B.qk=new A.b9(25e4)
-B.JI=new A.b9(2961926e3)
+B.JH=new A.b9(2961926e3)
 B.cs=new A.b9(3e5)
+B.JI=new A.b9(32e4)
 B.ql=new A.b9(35e4)
 B.qm=new A.b9(375e3)
 B.JJ=new A.b9(4e4)
@@ -115463,10 +115463,10 @@ B.Ns=s([B.Pd,B.OS,B.Qf],t.zg)
 B.rw=s(["text","multiline","number","phone","datetime","emailAddress","url","visiblePassword","name","address","none","webSearch","twitter"],t.s)
 B.Nt=s([239,191,189],t.t)
 B.NU=s([4,9,14,19],t.t)
-B.a3i=new A.bf("Sign In",null,null,null,null,null,null,null,null,null)
-B.G2=new A.ff(!1,B.a3i,t.Mt)
-B.a3m=new A.bf("Create Account",null,null,null,null,null,null,null,null,null)
-B.FZ=new A.ff(!0,B.a3m,t.Mt)
+B.a3j=new A.bf("Sign In",null,null,null,null,null,null,null,null,null)
+B.G2=new A.ff(!1,B.a3j,t.Mt)
+B.a3n=new A.bf("Create Account",null,null,null,null,null,null,null,null,null)
+B.FZ=new A.ff(!0,B.a3n,t.Mt)
 B.NV=s([B.G2,B.FZ],A.aw("G<ff<B>>"))
 B.os=new A.Mn(0,"named")
 B.Ek=new A.Mn(1,"anonymous")
@@ -115525,16 +115525,16 @@ B.OB=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","No
 B.dg=s([1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298],t.t)
 B.Ey=new A.j1("",6,"userDeleted")
 B.rA=s([B.eh,B.fo,B.d7,B.ei,B.fp,B.oH,B.Ey,B.oG],A.aw("G<j1>"))
-B.a3d=new A.bf("Daily Life",null,null,null,null,null,null,null,null,null)
-B.Jt=new A.j8("Daily Life",B.a3d,B.c6,null,t.b7)
-B.a2X=new A.bf("Food",null,null,null,null,null,null,null,null,null)
-B.Ju=new A.j8("Food",B.a2X,B.c6,null,t.b7)
-B.a3n=new A.bf("Transit",null,null,null,null,null,null,null,null,null)
-B.Jr=new A.j8("Transit",B.a3n,B.c6,null,t.b7)
-B.a3r=new A.bf("Panama Slang",null,null,null,null,null,null,null,null,null)
-B.Js=new A.j8("Panama Slang",B.a3r,B.c6,null,t.b7)
-B.a3q=new A.bf("Grammar Builder",null,null,null,null,null,null,null,null,null)
-B.Jq=new A.j8("Grammar Builder",B.a3q,B.c6,null,t.b7)
+B.a3e=new A.bf("Daily Life",null,null,null,null,null,null,null,null,null)
+B.Jt=new A.j8("Daily Life",B.a3e,B.c6,null,t.b7)
+B.a2Y=new A.bf("Food",null,null,null,null,null,null,null,null,null)
+B.Ju=new A.j8("Food",B.a2Y,B.c6,null,t.b7)
+B.a3o=new A.bf("Transit",null,null,null,null,null,null,null,null,null)
+B.Jr=new A.j8("Transit",B.a3o,B.c6,null,t.b7)
+B.a3s=new A.bf("Panama Slang",null,null,null,null,null,null,null,null,null)
+B.Js=new A.j8("Panama Slang",B.a3s,B.c6,null,t.b7)
+B.a3r=new A.bf("Grammar Builder",null,null,null,null,null,null,null,null,null)
+B.Jq=new A.j8("Grammar Builder",B.a3r,B.c6,null,t.b7)
 B.OE=s([B.Jt,B.Ju,B.Jr,B.Js,B.Jq],t.FG)
 B.Lo=new A.bg(61703,"MaterialIcons",null,!1)
 B.Vi=new A.rk(B.Lo,"Home",B.r9)
@@ -115602,8 +115602,8 @@ B.c3=new A.lq(1,"title")
 B.dy=new A.lq(2,"subtitle")
 B.fl=new A.lq(3,"trailing")
 B.P6=s([B.dx,B.c3,B.dy,B.fl],A.aw("G<lq>"))
-B.a2P=new A.bf("Present",null,null,null,null,null,null,null,null,null)
-B.G1=new A.ff("present",B.a2P,t.Zx)
+B.a2Q=new A.bf("Present",null,null,null,null,null,null,null,null,null)
+B.G1=new A.ff("present",B.a2Q,t.Zx)
 B.a2A=new A.bf("Past",null,null,null,null,null,null,null,null,null)
 B.G0=new A.ff("past",B.a2A,t.Zx)
 B.a2G=new A.bf("Near Future (Voy a...)",null,null,null,null,null,null,null,null,null)
@@ -115667,14 +115667,14 @@ B.fW=s([B.dA,B.cn,B.hP,B.hQ,B.kC],t.QP)
 B.PS=s(["newPassword"],t.s)
 B.PV=s(["password"],t.s)
 B.nW=new A.id(0,"system")
-B.a2T=new A.bf("System",null,null,null,null,null,null,null,null,null)
-B.FY=new A.ff(B.nW,B.a2T,t.b6)
+B.a2U=new A.bf("System",null,null,null,null,null,null,null,null,null)
+B.FY=new A.ff(B.nW,B.a2U,t.b6)
 B.a3w=new A.id(1,"light")
 B.a2x=new A.bf("Light",null,null,null,null,null,null,null,null,null)
 B.FX=new A.ff(B.a3w,B.a2x,t.b6)
 B.DC=new A.id(2,"dark")
-B.a3b=new A.bf("Dark",null,null,null,null,null,null,null,null,null)
-B.G_=new A.ff(B.DC,B.a3b,t.b6)
+B.a3c=new A.bf("Dark",null,null,null,null,null,null,null,null,null)
+B.G_=new A.ff(B.DC,B.a3c,t.b6)
 B.PW=s([B.FY,B.FX,B.G_],A.aw("G<ff<id>>"))
 B.Oe=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
 B.Pj=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
@@ -116896,8 +116896,8 @@ B.cH=new A.az9(1,"down")
 B.qG=new A.pu(1,B.eJ,B.ir,null)
 B.K3=new A.aG(12,0,12,0)
 B.aY=new A.zR(2,"ellipsis")
-B.a36=new A.bf("or use email",null,null,null,null,null,B.aY,null,null,null)
-B.TI=new A.aV(B.K3,B.a36,null)
+B.a37=new A.bf("or use email",null,null,null,null,null,B.aY,null,null,null)
+B.TI=new A.aV(B.K3,B.a37,null)
 B.KQ=new A.ja(1,B.cQ,B.TI,null)
 B.Ox=s([B.qG,B.KQ,B.qG],t.p)
 B.Vy=new A.Hj(B.aD,B.n,B.x,B.B,null,B.cH,null,0,B.Ox,null)
@@ -117274,14 +117274,14 @@ B.Yf=new A.mj(3,"hide")
 B.a7d=new A.mj(4,"remove")
 B.Yg=new A.mj(5,"timeout")
 B.Yh=new A.zu(null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.a39=new A.bf("Could not open AnythingTranslate in your browser.",null,null,null,null,null,null,null,null,null)
-B.Yi=new A.mi(B.a39,null,null,null,null,null,null,null,null,null,null,null,null,B.dc,!1,null,null,null,B.K,null)
+B.a3a=new A.bf("Could not open AnythingTranslate in your browser.",null,null,null,null,null,null,null,null,null)
+B.Yi=new A.mi(B.a3a,null,null,null,null,null,null,null,null,null,null,null,null,B.dc,!1,null,null,null,B.K,null)
 B.a3v=new A.bf("Profile updated.",null,null,null,null,null,null,null,null,null)
 B.Yj=new A.mi(B.a3v,null,null,null,null,null,null,null,null,null,null,null,null,B.dc,!1,null,null,null,B.K,null)
-B.a3g=new A.bf("Passkey registered! You can now sign in with 1 tap on this device.",null,null,null,null,null,null,null,null,null)
-B.Yk=new A.mi(B.a3g,null,null,null,null,null,null,null,null,null,null,null,null,B.dc,!1,null,null,null,B.K,null)
-B.a3e=new A.bf("Saved to Phrasebook & added to Flashcards!",null,null,null,null,null,null,null,null,null)
-B.Yl=new A.mi(B.a3e,null,null,null,null,null,null,null,null,null,null,null,null,B.dc,!1,null,null,null,B.K,null)
+B.a3h=new A.bf("Passkey registered! You can now sign in with 1 tap on this device.",null,null,null,null,null,null,null,null,null)
+B.Yk=new A.mi(B.a3h,null,null,null,null,null,null,null,null,null,null,null,null,B.dc,!1,null,null,null,B.K,null)
+B.a3f=new A.bf("Saved to Phrasebook & added to Flashcards!",null,null,null,null,null,null,null,null,null)
+B.Yl=new A.mi(B.a3f,null,null,null,null,null,null,null,null,null,null,null,null,B.dc,!1,null,null,null,B.K,null)
 B.D3=new A.I6(0,"permissive")
 B.Ym=new A.I6(1,"normal")
 B.Yn=new A.I6(2,"forced")
@@ -117667,44 +117667,44 @@ B.a2C=new A.bf("Sign Out",null,null,null,null,null,null,null,null,null)
 B.a2D=new A.bf("Next",null,null,null,null,null,null,null,null,null)
 B.a2E=new A.bf("Save",null,null,null,null,null,null,null,null,null)
 B.a2F=new A.bf("Learn More Phrases",null,null,null,null,null,null,null,null,null)
-B.a2H=new A.bf("Account & Settings",null,null,null,null,null,null,null,null,null)
-B.a2I=new A.bf("App Version",null,null,null,null,null,null,null,null,null)
-B.a2J=new A.bf("Listening Mode",null,null,null,null,null,null,null,null,null)
-B.a2K=new A.bf("Challenge Mode",null,null,null,null,null,null,null,null,null)
-B.a2L=new A.bf("Cancel",null,null,null,null,null,null,null,null,null)
+B.a2H=new A.bf("Plays pronunciation at 0.3x speed in quizzes and word taps.",null,null,null,null,null,null,null,null,null)
+B.a2I=new A.bf("Account & Settings",null,null,null,null,null,null,null,null,null)
+B.a2J=new A.bf("App Version",null,null,null,null,null,null,null,null,null)
+B.a2K=new A.bf("Listening Mode",null,null,null,null,null,null,null,null,null)
+B.a2L=new A.bf("Challenge Mode",null,null,null,null,null,null,null,null,null)
+B.a2M=new A.bf("Cancel",null,null,null,null,null,null,null,null,null)
 B.a_p=new A.A(!0,B.l,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.a2M=new A.bf("Go to home page",null,B.a_p,null,null,null,null,null,null,null)
-B.a2N=new A.bf('Save words you hear around Panama or build in "Hook It Up" \u2014 they sync across all your devices and appear in Review.',null,null,B.bA,null,null,null,null,null,null)
-B.a2O=new A.bf("Panama Cultural & Grammar Note",null,B.d2,null,null,null,null,null,null,null)
+B.a2N=new A.bf("Go to home page",null,B.a_p,null,null,null,null,null,null,null)
+B.a2O=new A.bf('Save words you hear around Panama or build in "Hook It Up" \u2014 they sync across all your devices and appear in Review.',null,null,B.bA,null,null,null,null,null,null)
+B.a2P=new A.bf("Panama Cultural & Grammar Note",null,B.d2,null,null,null,null,null,null,null)
 B.a1a=new A.A(!0,B.l,null,null,null,null,11,B.aR,null,0.8,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.a2Q=new A.bf("PICK UP WHERE YOU LEFT OFF",null,B.a1a,null,null,null,null,null,null,null)
-B.a2R=new A.bf("Spaced-Repetition Review",null,null,null,null,null,null,null,null,null)
-B.a2U=new A.bf("Show Answer",null,null,null,null,null,null,null,null,null)
-B.a2V=new A.bf("Add Passkey",null,null,null,null,null,null,null,null,null)
-B.a2W=new A.bf("Verbs, Grammar & Hook It Up",null,null,null,null,null,null,null,null,null)
-B.a2Y=new A.bf("Listen",null,null,null,null,null,null,null,null,null)
-B.a2Z=new A.bf("Open",null,null,null,null,null,null,null,null,null)
-B.a3_=new A.bf("Slow",null,null,null,null,null,null,null,null,null)
-B.a30=new A.bf("Home",null,null,null,null,null,null,null,null,null)
-B.a32=new A.bf("How It Sounds in Panama",null,B.d2,null,null,null,null,null,null,null)
-B.a33=new A.bf("Page Not Found",null,B.d2,null,null,null,null,null,null,null)
-B.a34=new A.bf("Add to My Panama Phrasebook",null,null,null,null,null,null,null,null,null)
+B.a2R=new A.bf("PICK UP WHERE YOU LEFT OFF",null,B.a1a,null,null,null,null,null,null,null)
+B.a2S=new A.bf("Spaced-Repetition Review",null,null,null,null,null,null,null,null,null)
+B.a2V=new A.bf("Show Answer",null,null,null,null,null,null,null,null,null)
+B.a2W=new A.bf("Add Passkey",null,null,null,null,null,null,null,null,null)
+B.a2X=new A.bf("Verbs, Grammar & Hook It Up",null,null,null,null,null,null,null,null,null)
+B.a2Z=new A.bf("Listen",null,null,null,null,null,null,null,null,null)
+B.a3_=new A.bf("Open",null,null,null,null,null,null,null,null,null)
+B.a30=new A.bf("Slow",null,null,null,null,null,null,null,null,null)
+B.a31=new A.bf("Home",null,null,null,null,null,null,null,null,null)
+B.a33=new A.bf("How It Sounds in Panama",null,B.d2,null,null,null,null,null,null,null)
+B.a34=new A.bf("Page Not Found",null,B.d2,null,null,null,null,null,null,null)
+B.a35=new A.bf("Add to My Panama Phrasebook",null,null,null,null,null,null,null,null,null)
 B.ZS=new A.A(!0,B.l,null,null,null,null,18,B.aa,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.a35=new A.bf("PA",null,B.ZS,null,null,null,null,null,null,null)
-B.a37=new A.bf("Complete a lesson or add a phrase to your Personal Phrasebook \u2014 every phrase is automatically scheduled here!",null,null,B.bA,null,null,null,null,null,null)
-B.a38=new A.bf("My Panama Phrasebook",null,null,null,null,null,null,null,null,null)
-B.a3a=new A.bf("Panama Spanish Lessons",null,null,null,null,null,null,null,null,null)
-B.a3c=new A.bf("Test Voice",null,null,null,null,null,null,null,null,null)
-B.a3f=new A.bf("Spanish Voice",null,B.Dz,null,null,null,null,null,null,null)
-B.a3h=new A.bf("Sign In with Passkey",null,null,null,null,null,null,null,null,null)
-B.a3j=new A.bf("Add Phrase",null,null,null,null,null,null,null,null,null)
+B.a36=new A.bf("PA",null,B.ZS,null,null,null,null,null,null,null)
+B.a38=new A.bf("Complete a lesson or add a phrase to your Personal Phrasebook \u2014 every phrase is automatically scheduled here!",null,null,B.bA,null,null,null,null,null,null)
+B.a39=new A.bf("My Panama Phrasebook",null,null,null,null,null,null,null,null,null)
+B.a3b=new A.bf("Panama Spanish Lessons",null,null,null,null,null,null,null,null,null)
+B.a3d=new A.bf("Test Voice",null,null,null,null,null,null,null,null,null)
+B.a3g=new A.bf("Spanish Voice",null,B.Dz,null,null,null,null,null,null,null)
+B.a3i=new A.bf("Sign In with Passkey",null,null,null,null,null,null,null,null,null)
+B.a3k=new A.bf("Add Phrase",null,null,null,null,null,null,null,null,null)
 B.a_q=new A.A(!0,B.l,null,null,null,null,12,B.aa,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.a3l=new A.bf("PA",null,B.a_q,null,null,null,null,null,null,null)
-B.a3o=new A.bf("Save to Phrasebook",null,null,null,null,null,null,null,null,null)
-B.a3p=new A.bf("Previous",null,null,null,null,null,null,null,null,null)
-B.a3s=new A.bf("Back to Lessons",null,null,null,null,null,null,null,null,null)
-B.a3t=new A.bf("Page Not Found",null,null,null,null,null,null,null,null,null)
-B.a3u=new A.bf("Plays pronunciation at 0.65x speed in quizzes and word taps.",null,null,null,null,null,null,null,null,null)
+B.a3m=new A.bf("PA",null,B.a_q,null,null,null,null,null,null,null)
+B.a3p=new A.bf("Save to Phrasebook",null,null,null,null,null,null,null,null,null)
+B.a3q=new A.bf("Previous",null,null,null,null,null,null,null,null,null)
+B.a3t=new A.bf("Back to Lessons",null,null,null,null,null,null,null,null,null)
+B.a3u=new A.bf("Page Not Found",null,null,null,null,null,null,null,null,null)
 B.Te=new A.i(0.056,0.024)
 B.Tu=new A.i(0.108,0.3085)
 B.Tb=new A.i(0.198,0.541)
