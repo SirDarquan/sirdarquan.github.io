@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Qué Xopa — Redirecting…</title>
+    <script>
+      (function () {
+        var l = window.location;
+        // Prevent redirect loops if the target base path itself does not exist
+        // (for example, an old/removed prerelease preview tag).
+        if (l.search && l.search.indexOf('?/') === 0) {
+          return;
+        }
+
+        var pathname = l.pathname;
+        var prereleaseMatch = pathname.match(/^(\/panama-spanish\/v[^/]+)(\/.*)?$/);
+        var basePath = null;
+        if (prereleaseMatch) {
+          basePath = prereleaseMatch[1];
+        } else if (
+          pathname === '/panama-spanish' ||
+          pathname.indexOf('/panama-spanish/') === 0
+        ) {
+          basePath = '/panama-spanish';
+        }
+
+        if (!basePath) {
+          return;
+        }
+
+        var subPath = pathname.slice(basePath.length);
+        var encodedSubPath = subPath.replace(/^\//, '').replace(/&/g, '~and~');
+        var search = l.search
+          ? '&' + l.search.slice(1).replace(/&/g, '~and~')
+          : '';
+
+        l.replace(
+          l.protocol +
+            '//' +
+            l.hostname +
+            (l.port ? ':' + l.port : '') +
+            basePath +
+            '/?/' +
+            encodedSubPath +
+            search +
+            l.hash
+        );
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Page not found. <a href="/panama-spanish/">Go to Qué Xopa</a>.</p>
+  </body>
+</html>
