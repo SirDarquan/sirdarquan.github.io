@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <clipPath id="panama-clip">
+      <rect x="1" y="1" width="62" height="62" rx="10" ry="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#panama-clip)">
+    <rect x="0" y="0" width="64" height="64" fill="#FFFFFF"/>
+    <rect x="32" y="0" width="32" height="32" fill="#D21034"/>
+    <rect x="0" y="32" width="32" height="32" fill="#005293"/>
+    <polygon points="16.00,6.60 18.11,13.10 24.94,13.10 19.41,17.11 21.53,23.60 16.00,19.59 10.47,23.60 12.59,17.11 7.06,13.10 13.89,13.10" fill="#005293"/>
+    <polygon points="48.00,38.60 50.11,45.10 56.94,45.10 51.41,49.11 53.53,55.60 48.00,51.59 42.47,55.60 44.59,49.11 39.06,45.10 45.89,45.10" fill="#D21034"/>
+  </g>
+  <rect x="1" y="1" width="62" height="62" rx="10" ry="10" fill="none" stroke="rgba(0,0,0,0.16)" stroke-width="2"/>
+</svg>
